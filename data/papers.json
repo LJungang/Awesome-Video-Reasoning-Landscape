@@ -68733,6 +68733,63 @@
         "video"
       ]
     },
+    "2611.41408": {
+      "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+      "url": "https://arxiv.org/abs/2611.41408",
+      "date": "2026-11-30",
+      "date_basis": "first-public",
+      "venue": "arXiv",
+      "resources": [
+        {
+          "kind": "project",
+          "label": "PMM",
+          "url": "https://shadow-weave.github.io/PMM/"
+        },
+        {
+          "kind": "code",
+          "label": "GitHub",
+          "url": "https://github.com/Shadow-Weave/PMM"
+        },
+        {
+          "kind": "weights",
+          "label": "PMM-9B",
+          "url": "https://huggingface.co/Shadow-Weave/PMM-9B"
+        },
+        {
+          "kind": "weights",
+          "label": "PMM-4B",
+          "url": "https://huggingface.co/Shadow-Weave/PMM-4B"
+        },
+        {
+          "kind": "data",
+          "label": "PMM-Memory",
+          "url": "https://huggingface.co/datasets/Shadow-Weave/PMM-Memory"
+        }
+      ],
+      "placements": [
+        {
+          "section": "agents",
+          "focus": "A root model writes Python to search timestamped video memory and select clips for visual inspection."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "https://arxiv.org/abs/2611.41408",
+          "https://shadow-weave.github.io/PMM/",
+          "https://github.com/Shadow-Weave/PMM"
+        ],
+        "review_level": "abstract and official implementation",
+        "input_modalities": {
+          "source": "https://github.com/Shadow-Weave/PMM",
+          "basis": "Questions and captions are text; the visual tool samples video frames, and memory construction can transcribe an optional audio track."
+        }
+      },
+      "input_modalities": [
+        "text",
+        "video",
+        "audio"
+      ]
+    },
     "acl:2026.acl-long.1716": {
       "title": "From Detection to Understanding: Multi-Turn Reasoning for Video Misinformation Analysis",
       "url": "https://aclanthology.org/2026.acl-long.1716/",
